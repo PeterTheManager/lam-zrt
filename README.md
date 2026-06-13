@@ -22,3 +22,7 @@ Contributions are welcome! Please open an issue or submit a pull request.
 ## License
 
 MIT
+
+## Contact
+
+For questions or inquiries, please open an issue in this repository.
